@@ -19,12 +19,12 @@ jobs:
   grpc-tests:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Run grpctestify
         uses: gripmock/grpctestify-action@v1
         with:
-          version: 1.4.10
+          version: 1.11.4
           command: run
           path: tests/greeter.gctf
 ```
@@ -63,7 +63,7 @@ Install only:
   uses: gripmock/grpctestify-action@v1
   with:
     install-only: true
-    version: 1.4.10
+    version: 1.11.4
 
 - name: Use in custom script
   run: grpctestify --version
